@@ -1,0 +1,23 @@
+# analyst worklog
+
+## 03 Aug 2026
+- uk share looks huge might be normal (0)
+- rfm segments noisy for one-time buyers (1)
+- export csvs for manager review (2)
+- todo monday: compare yoy (no yoy data lol) (3)
+- invoice date parsing seemed fine (4)
+- export csvs for manager review (5)
+- uk share looks huge might be normal (6)
+- uk share looks huge might be normal (7)
+- rfm segments noisy for one-time buyers (8)
+- france numbers looked weird before cancel fix (9)
+- uk share looks huge might be normal (10)
+- uk share looks huge might be normal (11)
+- invoice date parsing seemed fine (12)
+- todo monday: compare yoy (no yoy data lol) (13)
+- uk share looks huge might be normal (14)
+- export csvs for manager review (15)
+- uk share looks huge might be normal (16)
+- cohort table wide might need heatmap later (17)
+- todo monday: compare yoy (no yoy data lol) (18)
+- export csvs for manager review (19)
