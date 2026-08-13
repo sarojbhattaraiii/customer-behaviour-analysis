@@ -1,5 +1,7 @@
 # customer behaviour analysis
 
-online retail xlsx — behaviour stuff
+## setup
+pip install -r requirements.txt
 
-- load data eventually
+## run
+python run_all.py
