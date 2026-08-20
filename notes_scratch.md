@@ -337,3 +337,18 @@
 - uk share looks huge might be normal (27)
 - export csvs for manager review (28)
 - todo monday: compare yoy (no yoy data lol) (29)
+
+## 20 Aug 2026
+- uk share looks huge might be normal (0)
+- france numbers looked weird before cancel fix (1)
+- remember guest checkouts = null customer (2)
+- uk share looks huge might be normal (3)
+- todo monday: compare yoy (no yoy data lol) (4)
+- rfm segments noisy for one-time buyers (5)
+- cohort table wide might need heatmap later (6)
+- export csvs for manager review (7)
+- france numbers looked weird before cancel fix (8)
+- cohort table wide might need heatmap later (9)
+- france numbers looked weird before cancel fix (10)
+- todo monday: compare yoy (no yoy data lol) (11)
+- france numbers looked weird before cancel fix (12)
