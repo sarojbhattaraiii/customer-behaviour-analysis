@@ -11,7 +11,7 @@ def compute_rfm(df, ref_date=None):
         last_purchase=("InvoiceDate", "max"),
     )
     snap["recency_days"] = (ref_date - snap["last_purchase"]).dt.days
-    snap["avg_order_value"] = snap["monetary"] / snap["frequency"].replace(0, 0)
+    snap["avg_order_value"] = snap["monetary"] / snap["frequency"].clip(lower=1)
     return snap.reset_index()
 
 
