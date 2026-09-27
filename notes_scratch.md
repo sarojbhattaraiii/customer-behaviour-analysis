@@ -1095,3 +1095,17 @@
 - invoice date parsing seemed fine (9)
 - should chart top countries when mpl works (10)
 - france numbers looked weird before cancel fix (11)
+
+## 27 Sep 2026
+- invoice date parsing seemed fine (0)
+- cohort table wide might need heatmap later (1)
+- need to validate revenue = qty * price (2)
+- need to validate revenue = qty * price (3)
+- export csvs for manager review (4)
+- export csvs for manager review (5)
+- should chart top countries when mpl works (6)
+- should chart top countries when mpl works (7)
+- need to validate revenue = qty * price (8)
+- need to validate revenue = qty * price (9)
+- cohort table wide might need heatmap later (10)
+- uk share looks huge might be normal (11)
