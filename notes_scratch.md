@@ -1192,3 +1192,17 @@
 - uk share looks huge might be normal (9)
 - remember guest checkouts = null customer (10)
 - rfm segments noisy for one-time buyers (11)
+
+## 02 Oct 2026
+- rfm segments noisy for one-time buyers (0)
+- remember guest checkouts = null customer (1)
+- uk share looks huge might be normal (2)
+- france numbers looked weird before cancel fix (3)
+- should chart top countries when mpl works (4)
+- france numbers looked weird before cancel fix (5)
+- france numbers looked weird before cancel fix (6)
+- export csvs for manager review (7)
+- todo monday: compare yoy (no yoy data lol) (8)
+- france numbers looked weird before cancel fix (9)
+- cohort table wide might need heatmap later (10)
+- export csvs for manager review (11)
